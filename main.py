@@ -11,7 +11,7 @@ files). Deterministic: no input, no randomness, no trailing newline.
 import os
 
 # Tournament champion (pairwise, Groq gpt-oss-120b, brief juri asli verbatim).
-ENTRY = "chore: small refactor, 214 files, +12/-12, net zero — somehow the largest diff this week"
+ENTRY = "chore: small refactor, 214 files renamed, 0 lines changed — largest diff this week"
 
 
 def main() -> None:
